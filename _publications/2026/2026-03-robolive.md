@@ -3,7 +3,7 @@ title:          "RoboLive: Real-Time Robot Manipulation with Vision Language Mod
 # Provisional release date, as requested.
 date:           2026-12-07 00:00:00 +0000
 selected:       true
-pub:            "Preprint"
+pub_post:       'Under review.'
 pub_date:       "2026"
 
 abstract: >-
@@ -13,7 +13,7 @@ abstract: >-
   a 20 Hz controller keep the robot moving during model inference. The system
   transfers to a real xArm6 robot without real-robot training data.
 
-cover:          /assets/publications/2026-robolive/method.png
+cover:          /assets/publications/2026-robolive/overview.mp4
 authors:
   - Bingxuan Li
   - Yizhuo Wu

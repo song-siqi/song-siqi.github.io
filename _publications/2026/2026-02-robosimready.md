@@ -11,7 +11,7 @@ abstract: >-
   reconstruction in MuJoCo and Isaac Sim, evaluating loading, physical stability,
   and robot interaction separately from reconstruction fidelity.
 
-cover:          /assets/publications/2026-robosimready/teaser.webp
+cover:          /assets/publications/2026-robosimready/overview.mp4
 authors:
   - Bingxuan Li
   - Siqi Song
@@ -33,5 +33,4 @@ links:
   Paper: https://arxiv.org/pdf/2612.00957
   Code: https://github.com/RoboSimReady/code
   Dataset: https://huggingface.co/datasets/RoboSimReady/benchmark
-  Run logs: https://huggingface.co/datasets/RoboSimReady/agent-runs
 ---
