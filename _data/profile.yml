@@ -26,8 +26,13 @@ short_bio: >-
     Previously, I received my B.Eng. in <a href="https://ee.tsinghua.edu.cn/" target="_blank">Electronic Engineering</a> from <a href="https://www.tsinghua.edu.cn/" target="_blank">Tsinghua University</a> in 2026, where I was recognized as an Outstanding Graduate.
   </p>
   <p>
-    My interests focus on Robot Learning, with a focus on how robots can <strong>acquire and use world knowledge</strong> to act reliably in open-ended environments, and how this process can become a <strong>data flywheel for scalable robotic systems</strong>.
-    Feel free to drop me an email if you are interested in my research or have any questions!
+    My research interests lie in <strong>robotics</strong>, driven by a simple question: <strong>As AI continues to advance, what can robots do for humanity?</strong>
+  </p>
+  <p>
+    If you're interested in my research or would like to collaborate, feel free to drop me an email!
+  </p>
+  <p>
+    <strong style="color: #b42318;">I am actively seeking research internship opportunities in robotics for Summer 2027.</strong> Feel free to reach out!
   </p>
 #  <ul>
 #    <li><strong>Leveraging Human World Knowledge for Scalable Robotic Perception</strong>: How to make use of multiple sources of data such as human demonstrations, foundation models, Internet data, and synthetic data? How to leverage these abundant, low-cost data into universal perceptual priors for scalable robotic systems?</li>
